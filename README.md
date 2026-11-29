@@ -24,21 +24,21 @@ We replayed a real nickel case on real satellite data, using only the declaratio
 
 The activity curve peaks in 2022 and drops to almost zero after the ministry halted mining in August 2023. The system did not know that date.
 
-**Limits.** Satellites see digging, not ore grade. Flags are discrepancies to clarify with the supplier, not proof of an offence. This is a retrospective test; the declarations were reconstructed from public reports.
-
-## Built at
-
-12th CASSINI Hackathon: EU Space for Peace and Resilience, challenge "Countering transnational crime and terrorism with space data", November 2026.
+**Limits.** Satellites see digging, not ore grade. Flags are discrepancies to clarify with the supplier, not proof of an offence. The declarations were reconstructed from public reports.
 
 ## Team and contact
 
 | Name | Role | Contact |
 | --- | --- | --- |
-| Jakub Smaga | Remote sensing and engineering | [email] · [LinkedIn] |
-| [Name] | [Role] | [email] · [LinkedIn] |
-| [Name] | [Role] | [email] · [LinkedIn] |
+| Jakub Smaga | Remote sensing machine learning engineer | jakub.smaga04@gmail.com · https://www.linkedin.com/in/jakub-smaga-33b9812b0/ |
+| Jan Szwedo | Business Lead | jan.1szwedo@gmail.com · https://www.linkedin.com/in/jan-szwedo-503324451/ |
+| Aleksandra Chraboł | Project Lead | aleksandra_chrabol@icloud.com · https://www.linkedin.com/in/aleksandra-chrabo%C5%82/ |
 
 The source code is not public. Get in touch for a demo or access.
+
+## Built at
+
+12th CASSINI Hackathon: EU Space for Peace and Resilience, challenge "Countering transnational crime and terrorism with space data", November 2026.
 
 ## Data
 
