@@ -1,4 +1,4 @@
-# [Project name]: satellite checks of battery-mineral supply declarations
+# NadirAudit: satellite checks of battery-mineral supply declarations
 
 **We compare what mining suppliers declare with what Copernicus satellites actually see.**
 
