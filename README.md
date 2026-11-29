@@ -2,7 +2,7 @@
 
 **We compare what mining suppliers declare with what Copernicus satellites actually see.**
 
-![Mandiodo, Indonesia: mining activity 2021–2024](mandiodo_timelapse.gif)
+![Mandiodo, Indonesia: mining activity 2021–2024](timelapse.gif)
 
 *Mandiodo, North Konawe, Indonesia, 2021–2024. Orange: new pits our system detected inside the concession from Sentinel-2 and Sentinel-1. Red number: the area opened above the 40-hectare permit declared for 2022.*
 
